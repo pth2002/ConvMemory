@@ -247,8 +247,7 @@ agent can reason about it.
 | Chinese dual-space GTE | [Purdy0228/ConvMemory-ZH-DualSpace-GTE](https://huggingface.co/Purdy0228/ConvMemory-ZH-DualSpace-GTE) |
 | Chinese OPC student (BGE) | [Purdy0228/ConvMemory-OPC-Student-BGE](https://huggingface.co/Purdy0228/ConvMemory-OPC-Student-BGE) |
 
-The v1 checkpoint is also a [GitHub release asset](https://github.com/pth2002/ConvMemory/releases/download/v0.1.0/convmemory-locomo-mpnet.zip);
-offline setup instructions are in [docs/MODEL_CARD.md](https://github.com/pth2002/ConvMemory/blob/main/docs/MODEL_CARD.md).
+The v1 model card is in [docs/MODEL_CARD.md](https://github.com/pth2002/ConvMemory/blob/main/docs/MODEL_CARD.md).
 Checkpoints and embeddings must share an embedding model family and dimension.
 
 ## API surface
